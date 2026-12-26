@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="theme-color" content="#3f9df0" />
+  <meta name="description" content="A calm, colourful open-world monster truck playground for kids. No timers, no scores, no losing." />
+  <link rel="manifest" href="./manifest.webmanifest" />
+  <link rel="icon" href="./icon.svg" type="image/svg+xml" />
+  <title>Monster Truck Playground</title>
+  <meta name="claude:search" content="A calm 3D open-world monster truck sandbox game for kids. Drive one of six colourful monster trucks around an arena with jumps, a loop-the-loop, a tunnel, bridges, mud and a mountain trail, and smash crates and squash old cars. There is no way to lose: no timers or scores, and the truck recovers itself. Works with keyboard, touch buttons or a gamepad." />
+</head>
+<body>
+  <div id="app">
+    <canvas id="game"></canvas>
+    <div id="loading">
+      <div class="load-truck">
+        <svg viewBox="0 0 120 70" width="160"><rect x="20" y="14" width="64" height="22" rx="7" fill="#ff4757"/><rect x="48" y="4" width="30" height="16" rx="5" fill="#ff6b6b"/><circle cx="32" cy="48" r="18" fill="#333"/><circle cx="88" cy="48" r="18" fill="#333"/><circle cx="32" cy="48" r="7" fill="#ffd23f"/><circle cx="88" cy="48" r="7" fill="#ffd23f"/></svg>
+      </div>
+      <div class="load-text">Building the playground…</div>
+      <div class="load-bar"><div id="load-fill"></div></div>
+    </div>
+    <div id="ui"></div>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

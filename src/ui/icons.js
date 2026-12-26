@@ -1,0 +1,32 @@
+// Simple, bold inline SVG icons (currentColor).
+const s = (body, fill = false) => `<svg viewBox="0 0 24 24" fill="${fill ? 'currentColor' : 'none'}" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${body}</svg>`;
+
+export const ICON = {
+  play: s('<path d="M7 4.5v15l12-7.5z" fill="currentColor"/>'),
+  truck: s('<path d="M3 13h11V8H8L6 11H3z" fill="currentColor"/><path d="M14 13h6l-1.5-4H14z"/><circle cx="7" cy="16.5" r="3" fill="currentColor"/><circle cx="17" cy="16.5" r="3" fill="currentColor"/>'),
+  gear: s('<circle cx="12" cy="12" r="3.2"/><path d="M12 2.5v3M12 18.5v3M2.5 12h3M18.5 12h3M5.3 5.3l2.1 2.1M16.6 16.6l2.1 2.1M5.3 18.7l2.1-2.1M16.6 7.4l2.1-2.1"/>'),
+  access: s('<circle cx="12" cy="4.5" r="2" fill="currentColor"/><path d="M5 8.5l7 1.5 7-1.5M12 10v5M12 15l-3.5 6M12 15l3.5 6"/>'),
+  left: s('<path d="M15 4l-8 8 8 8" stroke-width="3.5"/>'),
+  right: s('<path d="M9 4l8 8-8 8" stroke-width="3.5"/>'),
+  back: s('<path d="M10 5l-6 7 6 7M4 12h16"/>'),
+  fullscreen: s('<path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/>'),
+  reset: s('<path d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4h4"/>'),
+  sparkle: s('<path d="M12 3l2 6 6 2-6 2-2 6-2-6-6-2 6-2z" fill="currentColor"/>'),
+  camera: s('<rect x="3" y="7" width="18" height="13" rx="3"/><circle cx="12" cy="13.5" r="3.5"/><path d="M8.5 7l1.5-3h4l1.5 3"/>'),
+  zoom: s('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21M8 10.5h5M10.5 8v5"/>'),
+  sound: s('<path d="M4 9.5h3.5L12 5v14l-4.5-4.5H4z" fill="currentColor"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a7.5 7.5 0 0 1 0 11"/>'),
+  mute: s('<path d="M4 9.5h3.5L12 5v14l-4.5-4.5H4z" fill="currentColor"/><path d="M16 9.5l5 5M21 9.5l-5 5"/>'),
+  hand: s('<path d="M8 13V5.5a1.5 1.5 0 0 1 3 0V11M11 11V4.5a1.5 1.5 0 0 1 3 0V11M14 11V6a1.5 1.5 0 0 1 3 0v8a7 7 0 0 1-7 7 6 6 0 0 1-5-3l-2-3.5a1.5 1.5 0 0 1 2.6-1.5L8 15"/>'),
+  tilt: s('<rect x="6" y="3" width="12" height="18" rx="2.5" transform="rotate(-18 12 12)"/><path d="M2 7c-1 3-1 7 0 10M22 7c1 3 1 7 0 10"/>'),
+  star: s('<path d="M12 2.8l2.8 5.8 6.3.9-4.6 4.4 1.1 6.3L12 17.3 6.4 20.2l1.1-6.3L2.9 9.5l6.3-.9z" fill="currentColor"/>'),
+  gas: s('<path d="M6 21V5a2 2 0 0 1 2-2h5a2 2 0 0 1 2 2v16M4 21h13M15 9l3 1.5V17a1.5 1.5 0 0 0 3 0V8l-3-3"/><rect x="8.5" y="6" width="4" height="4" fill="currentColor"/>'),
+  wheel: s('<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.2" fill="currentColor"/><path d="M12 14.2V21M9.9 11.4L3.3 9.6M14.1 11.4l6.6-1.8"/>'),
+  brake: s('<rect x="5" y="5" width="14" height="14" rx="4" fill="currentColor" stroke="none"/><path d="M9 12h6" stroke="#fff" stroke-width="3"/>'),
+  speed: s('<path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-6"/><circle cx="12" cy="17" r="1.6" fill="currentColor"/>'),
+  engine: s('<path d="M4 10h3l2-3h6l2 3h3v7h-3l-2 2H9l-2-2H4z"/><path d="M10 12l-1 3h2l-1 2"/>'),
+  home: s('<path d="M4 11l8-7 8 7v9H4z"/><path d="M10 20v-5h4v5"/>'),
+  turbo: s('<path d="M13 2L5 13.5h6L10 22l9-12h-6z" fill="currentColor"/>'),
+  jump: s('<path d="M12 3l-6 7h4v6h4v-6h4z" fill="currentColor"/><path d="M6 20c2-1.5 4-1.5 6 0s4 1.5 6 0"/>'),
+  horn: s('<path d="M3 10v4h3l9 5V5L6 10z" fill="currentColor"/><path d="M18 8.5c1 1 1 6 0 7M20.5 6.5c2 2.5 2 8.5 0 11"/>'),
+  recover: s('<path d="M20 12a8 8 0 1 1-2.4-5.7"/><path d="M20 4v5h-5"/><path d="M8.5 13.5l2.5 2.5 4.5-5" stroke-width="2.8"/>'),
+};
